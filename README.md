@@ -1,5 +1,5 @@
 <h1 align="center">
-  Hi there, I'm drgnbon 👋
+  Hi there, I'm aximura 👋
 </h1>
 
 ![GitHub Snake](https://github.com/drgnbon/drgnbon/blob/output/github-snake-dark.svg)
